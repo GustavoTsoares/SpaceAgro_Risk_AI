@@ -218,5 +218,5 @@ A solução mostra que dados originados por satélites, sensores e sistemas digi
 
 ## 12. Links
 
-Link do repositório GitHub: inserir link aqui
-Link do vídeo demonstrativo: inserir link aqui
+Link do repositório GitHub: https://github.com/GustavoTsoares/SpaceAgro_Risk_AI  
+Link do vídeo demonstrativo: https://youtu.be/lzdVsWnOpPY?is=OimrdZaAw-_1f0FP  
